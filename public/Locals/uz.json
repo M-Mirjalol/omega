@@ -1,0 +1,40 @@
+{
+  "header": {
+    "demos": "Demo",
+    "pages": "Sahifalar",
+    "support": "Yordam",
+    "btn": "Beta kirish"
+  },
+  "hero": {
+    "title1": "Keyingi",
+    "title2": "landing sahifangizni",
+    "titleHighlight": "5 daqiqada yarating!",
+    "text": "Omega yordamida ko‘proq mijoz olib keladigan landing sahifalar yarating. Ko‘plab bloklar bilan kod yozmasdan sahifa tuzish mumkin.",
+    "email": "Email manzil",
+    "company": "Kompaniya nomi",
+    "companySize": "Kompaniya hajmi",
+    "budget": "Yillik byudjet",
+    "btn": "Beta kirish"
+  },
+  "about": {
+    "title": "Nima uchun Omega siz uchun eng yaxshi tanlov bo‘ladi?",
+    "text": "Omega haqida bilish uchun ushbu 1 daqiqalik videoni tomosha qiling."
+  },
+  "section": [
+    { "title": "To‘liq moslashuvchan", "text": "Barcha qurilmalarda mukammal ishlaydi" },
+    { "title": "Bir nechta maketlar", "text": "Turli dizayn variantlari mavjud" },
+    { "title": "Tez yuklanish", "text": "Optimallashtirilgan va tezkor ishlash" },
+    { "title": "Yuqori darajadagi yordam", "text": "Har doim qo‘llab-quvvatlash xizmati" },
+    { "title": "Boy hujjatlar", "text": "Tushunarli va batafsil qo‘llanma" },
+    { "title": "Umrbod yangilanishlar", "text": "Doimiy bepul yangilanishlar" }
+  ],
+
+  "main": {
+    "link": "Yangi funksiyalar qo‘shildi!",
+    "title": "Har bir elementni sudrab qo‘ying",
+    "text": "Omega bilan o‘z landing sahifalaringizni yarating, bu har qanday saytga qaraganda ko‘proq tashrif buyuruvchilarni jalb qiladi. Ko‘plab noyob bloklar yordamida kodsiz sahifa yaratish oson."
+  }
+}
+
+
+

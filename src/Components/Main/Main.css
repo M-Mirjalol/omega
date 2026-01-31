@@ -1,0 +1,93 @@
+.main {
+  padding: 100px 0;
+  background-color: #0f0f0f; /* Figma dagi qora fon */
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.main__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+.main__image-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.main__hero-img {
+  width:550px;
+  max-width: 600px;
+  display: block;
+  z-index: 2;
+  position: relative;
+  border-radius: 50% ; 
+}
+
+.oval-bg {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(40, 40, 120, 0.4);
+  border-radius: 50%;
+  top: -20px;
+  left: -40px;
+  z-index: 1;
+  filter: blur(40px);
+}
+.main__text-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: #4c4cf1;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 4px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.main__text-block h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  color: #fff;
+}
+
+.main__text-block p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #a0a0a0; 
+  max-width: 450px;
+}
+@media (max-width: 992px) {
+  .main__content {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+  }
+  
+  .main__text-block {
+    align-items: center;
+  }
+
+  .main__text-block h1 {
+    font-size: 36px;
+  }
+}

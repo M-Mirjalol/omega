@@ -1,0 +1,40 @@
+{
+  "header": {
+    "demos": "Demos",
+    "pages": "Pages",
+    "support": "Support",
+    "btn": "Get Beta Access"
+  },
+ 
+  "hero": {
+    "title1": "Build your next",
+    "title2": "landing page in",
+    "titleHighlight": "5 minutes!",
+    "text": "Create custom landing pages with Omega that convert more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
+    "email": "Email address",
+    "company": "Company name",
+    "companySize": "Company size",
+    "budget": "Yearly budget",
+    "btn": "Get Beta Access"
+  },
+  "about":{
+    "title":"Why Omega would be your best fit?",
+    "text":"Watch this 1 min video to learn about Omega."
+  },
+
+  "section": [
+    { "title": "Fully Responsive", "text": "With lots of unique" },
+    { "title": "Multiple Layouts", "text": "With lots of unique" },
+    { "title": "Faster Loading", "text": "With lots of unique" },
+    { "title": "Super Support", "text": "With lots of unique" },
+    { "title": "Rich Documentation", "text": "With lots of unique" },
+    { "title": "Lifetime Updates", "text": "With lots of unique" }
+  ],
+  "main":{
+    "link":"New Feature Added!",
+    "title":"Drag and drop every",
+    "text":"Create custom landing pages with Omega that converts more visitors than any website. With lots of unique blocks, you can easily build a page without coding."
+  }
+}
+
+
